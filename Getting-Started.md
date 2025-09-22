@@ -81,4 +81,9 @@ If you have done all of the above, you simple have to add the following to your 
 StatusHudSystem.AddElementType(typeof(StatusHudAddonExampleElement));
 ```
 Just make sure that this is called in a constructor sometime before the player is loaded into the world.
+
 ---
+
+And there you have it! A custom Status HUD element.
+
+If you wish to improve this documentation, feel free to raise an issue or contact me on the Vintage Story Discord.
